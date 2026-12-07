@@ -5,10 +5,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="Kognis"
-                android:label="Board Buddy"
-        android:icon="@mipmap/ic_launcher"
-        android:theme="@style/Theme.BoardBuddy"
+        android:label="PrepPulse"
         android:theme="@style/Theme.BoardBuddy"
         android:supportsRtl="true">
         <activity
