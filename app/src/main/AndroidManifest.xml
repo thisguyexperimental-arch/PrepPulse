@@ -5,7 +5,7 @@
 
     <application
         android:allowBackup="true"
-        android:label="PrepPulse"
+        android:label="Kognis"
         android:theme="@style/Theme.BoardBuddy"
         android:supportsRtl="true">
         <activity
