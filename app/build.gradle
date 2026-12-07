@@ -5,7 +5,7 @@ android {
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.preppulse.app"
+        applicationId "com.kognis.app"
         minSdk 24
         targetSdk 34
         versionCode 1
