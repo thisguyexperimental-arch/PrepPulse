@@ -1,7 +1,7 @@
 plugins { id 'com.android.application' }
 
 android {
-    namespace 'com.preppulse.app'
+    namespace 'com.boardbuddy.app'
     compileSdk 34
 
     defaultConfig {
